@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, *[class*="dark"] *));
+
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('/fonts/SFPRODISPLAYREGULAR.OTF') format('opentype');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('/fonts/SFPRODISPLAYBOLD.OTF') format('opentype');
+  font-weight: 700;
+}
+
+body {
+  font-family: 'SF Pro Display', sans-serif;
+  @apply bg-zinc-50 text-zinc-900 dark:bg-[#050505] dark:text-zinc-100 antialiased overflow-x-hidden transition-colors duration-300;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
